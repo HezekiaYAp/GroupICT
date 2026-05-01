@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Page</title>
+  <style>
+    body {
+font-family: Arial, sans-serif;
+background: url('https://scontent.fcrk1-1.fna.fbcdn.net/v/t1.15752-9/676893597_26791259183823796_2536238483248064179_n.png?_nc_cat=108&ccb=1-7&_nc_sid=9f807c&_nc_ohc=S5pR5TSSEUsQ7kNvwEypqP7&_nc_oc=AdrcGVpUTEpWMXvPI7VpZZI-wCl-inKpjxkJRo4Rodvt_UwGLsdJwErRpj-HZpSr3g0&_nc_zt=23&_nc_ht=scontent.fcrk1-1.fna&_nc_ss=7b2a8&oh=03_Q7cD5QE4kVpV5pvH8KxLRvjJ9i16ssSHI2umfJKLDmprmgLPUg&oe=6A1B8AA0') 
+no-repeat center center fixed;
+background-size: cover;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin: 0;
+}
+.login-box {
+background: rgba(255, 255, 255, 0.9);
+padding: 30px;
+border-radius: 8px;
+box-shadow: 0 0 10px rgba(0,0,0,0.3);
+width: 300px;
+text-align: center;
+}
+.avatar {
+width: 100px;
+height: 100px;
+border-radius: 50%;
+margin-bottom: 15px;
+}
+input {
+width: 90%;
+padding: 10px;
+margin: 10px 0;
+border: 1px solid #ccc;
+border-radius: 5px;
+}
+button {
+width: 95%;
+padding: 10px;
+background: #d5dce4;
+color: white;
+border-radius: 5px;
+cursor: pointer;
+border: none;
+}
+button:hover {
+background: #adb3b9;
+}
+#message {
+margin-top: 15px;
+font-weight: bold;
+}
+</style>
+</head>
+<body>
+<div class="login-box">
+<img class="avatar" src="https://img.lovepik.com/png/20231031/User-avatar-login-interface-abstract-blue-icon-profile-picture-round_430107_wh860.png" alt="Avatar">
+<h2>Login</h2>
+<input type="text" id="username" placeholder="Enter Username">
+<input type="password" id="password" placeholder="Enter Password">
+<button onclick="login()">Login</button>
+<p id="message"></p>
+</div>
+<script>
+function login() {
+const user = document.getElementById("username").value;
+const pass = document.getElementById("password").value;
+const message = document.getElementById("message");
+
+if (user === "Teacher" && pass === "Teacher#") {
+message.textContent = "Access granted";
+message.style.color = "green";
+} else {
+message.textContent = "Access denied";
+message.style.color = "red";
+}
+}
+</script>
+</body>
+</html>
+
+
